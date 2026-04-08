@@ -1,0 +1,21 @@
+.spinner-image {
+  height: 40px;
+  margin: -15px;
+}
+
+
+.welcome-message {
+  color: rgb(120, 120, 120);
+  text-align: center;
+}
+
+.app-container {
+  max-width: 600px;
+  margin-right: auto;
+  margin-left: auto;
+
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
